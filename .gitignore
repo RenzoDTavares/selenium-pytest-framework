@@ -1,0 +1,15 @@
+# .gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+reports/
+screenshots/
+logs/
+.env
+.DS_Store
+.idea/
+.vscode/

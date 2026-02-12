@@ -1,0 +1,4 @@
+pytest
+selenium
+pytest-html==3.2.0
+webdriver-manager
